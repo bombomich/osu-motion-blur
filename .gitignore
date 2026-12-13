@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE settings
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Distribution / packaging / build
+build/
+dist/
+*.egg-info/
+*.spec
+
+# User presets & local media outputs
+osu_motion_blur_presets.json
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.webm
+*.osr
+*.osu
+
+# OS files
+Thumbs.db
+.DS_Store

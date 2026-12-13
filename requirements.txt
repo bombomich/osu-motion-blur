@@ -1,0 +1,6 @@
+customtkinter>=5.2.0
+imageio-ffmpeg>=0.5.1
+moderngl>=5.10.0
+numpy>=1.26.0
+opencv-python>=4.9.0
+pillow>=10.2.0
